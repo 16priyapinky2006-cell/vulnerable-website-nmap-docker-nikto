@@ -1,0 +1,16 @@
+2,4c2,8
+< Date: Thu, 03 Dec 2026 05:47:39 GMT
+< Server: Apache/2.4.25 (Debian)
+< Set-Cookie: PHPSESSID=61d3ij5rtn3mhsa47h29sl1i27; path=/
+---
+> Date: Thu, 03 Dec 2026 06:59:09 GMT
+> Server: Apache
+> X-Frame-Options: SAMEORIGIN
+> X-Content-Type-Options: nosniff
+> Referrer-Policy: no-referrer
+> Content-Security-Policy: default-src 'self'; script-src 'self'; object-src 'none'
+> Set-Cookie: PHPSESSID=f8qtgouna2dbnj6js750efrmm5; path=/
+8c12
+< Set-Cookie: PHPSESSID=61d3ij5rtn3mhsa47h29sl1i27; path=/
+---
+> Set-Cookie: PHPSESSID=f8qtgouna2dbnj6js750efrmm5; path=/
