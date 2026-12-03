@@ -78,7 +78,8 @@ All exercises were performed against DVWA Security Level **Low**.
 |---|---|---|
 | Server header | `Apache/2.4.25 (Debian)` | `Apache` (version hidden) |
 | Security headers present (of 4) | 0 | 4 |
-| Nikto items reported | <PASTE: grep -i "items reported" evidence/nikto_before.txt> | 8 (see `evidence/nikto_after.txt`) |
+| Nikto items reported | <| Nikto findings (security-relevant lines) | 14 | 9 |
+(see `evidence/nikto_after.txt`) |
 | SQLi / XSS / Command Injection | Exploitable | Blocked at Impossible level |
 | Lynis hardening index (host) | 64 | 65 |
 
